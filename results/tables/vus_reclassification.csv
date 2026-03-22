@@ -1,0 +1,119 @@
+position,ref_aa,alt_aa,hgvs,clinvar_id,clinvar_description,review_status,ensemble_score,ensemble_n_predictors,pathogenicity_tier,recommendation,concordance
+2,T,S,p.Thr2Ser,3634890,Uncertain significance,"criteria provided, single submitter",0.2365007324542769,16,Tier 4 (likely benign),Likely benign (BP4_Strong),3/16 damaging
+5,P,L,p.Pro5Leu,2098623,Uncertain significance,"criteria provided, single submitter",0.4463131726159726,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),7/16 damaging
+10,T,I,p.Thr10Ile,1702827,Uncertain significance,"criteria provided, single submitter",0.3465194571214386,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),5/16 damaging
+13,R,L,p.Arg13Leu,1319813,Uncertain significance,"criteria provided, single submitter",0.4582523202331388,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),8/16 damaging
+15,N,D,p.Asn15Asp,4536545,Uncertain significance,"criteria provided, single submitter",0.6786011963435116,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),10/16 damaging
+24,A,T,p.Ala24Thr,1041372,Uncertain significance,"criteria provided, single submitter",0.670848674720178,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),11/16 damaging
+30,R,C,p.Arg30Cys,1026966,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.7498410357399194,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+30,R,H,p.Arg30His,1064356,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.7015011567334329,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),12/16 damaging
+31,I,V,p.Ile31Val,660500,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.262800310221009,16,Tier 4 (likely benign),Likely benign (BP4_Strong),4/16 damaging
+33,N,S,p.Asn33Ser,3712266,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.5600890011846594,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),8/16 damaging
+39,E,K,p.Glu39Lys,1736349,Uncertain significance,"criteria provided, single submitter",0.6784473198641989,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),12/16 damaging
+46,E,K,p.Glu46Lys,540349,Uncertain significance,"criteria provided, single submitter",0.3963474340114972,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),6/16 damaging
+46,E,Q,p.Glu46Gln,3362325,Uncertain significance,"criteria provided, single submitter",0.3708065540633602,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),6/16 damaging
+51,M,I,p.Met51Ile,2793232,Uncertain significance,"criteria provided, single submitter",0.1823271047128934,16,Tier 5 (high confidence benign),Likely benign (BP4_Strong),2/16 damaging
+51,M,V,p.Met51Val,1346224,Uncertain significance,"criteria provided, single submitter",0.1263932448635029,16,Tier 5 (high confidence benign),Likely benign (BP4_Strong),2/16 damaging
+56,M,T,p.Met56Thr,2121188,Uncertain significance,"criteria provided, single submitter",0.7663666119419491,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),14/16 damaging
+59,R,H,p.Arg59His,2317569,Uncertain significance,"criteria provided, single submitter",0.7086963008215674,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),11/16 damaging
+59,R,P,p.Arg59Pro,473119,Uncertain significance,"criteria provided, single submitter",0.7814272399952178,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),14/16 damaging
+59,R,C,p.Arg59Cys,3691996,Uncertain significance,"criteria provided, single submitter",0.651795905464469,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),11/16 damaging
+62,L,V,p.Leu62Val,935230,Uncertain significance,"criteria provided, single submitter",0.4568318496261964,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),8/16 damaging
+62,L,I,p.Leu62Ile,4746670,Uncertain significance,"criteria provided, single submitter",0.3608721600871778,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),7/16 damaging
+65,L,S,p.Leu65Ser,1437643,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.7005870083186797,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),10/16 damaging
+69,G,A,p.Gly69Ala,1446397,Uncertain significance,"criteria provided, single submitter",0.7007758404892446,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),12/16 damaging
+70,S,G,p.Ser70Gly,1314431,Uncertain significance,"criteria provided, single submitter",0.1989388108837528,16,Tier 5 (high confidence benign),Likely benign (BP4_Strong),2/16 damaging
+72,P,L,p.Pro72Leu,1479692,Uncertain significance,"criteria provided, single submitter",0.7439681772721781,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+83,D,Y,p.Asp83Tyr,836472,Uncertain significance,"criteria provided, single submitter",0.8243575498887008,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+85,A,V,p.Ala85Val,540347,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.3454725215422354,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),7/16 damaging
+86,R,L,p.Arg86Leu,4801008,Uncertain significance,"criteria provided, single submitter",0.4477168168578566,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),9/16 damaging
+89,K,N,p.Lys89Asn,473120,Uncertain significance,"criteria provided, single submitter",0.3590865831164809,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),6/16 damaging
+97,L,R,p.Leu97Arg,1484760,Uncertain significance,"criteria provided, single submitter",0.732490862490571,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+101,F,L,p.Phe101Leu,540348,Uncertain significance,"criteria provided, single submitter",0.6770374499809471,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),13/16 damaging
+105,V,M,p.Val105Met,2443534,Uncertain significance,"criteria provided, single submitter",0.7227227683401948,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+106,L,P,p.Leu106Pro,540350,Uncertain significance,"criteria provided, single submitter",0.8043459965168538,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+108,V,M,p.Val108Met,2500633,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.6702665864415566,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),11/16 damaging
+110,M,T,p.Met110Thr,4742899,Uncertain significance,"criteria provided, single submitter",0.6851850252925931,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+111,R,H,p.Arg111His,426282,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.5957459958639797,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),11/16 damaging
+111,R,C,p.Arg111Cys,1698422,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.6901179552015266,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+112,H,R,p.His112Arg,2823037,Uncertain significance,"criteria provided, single submitter",0.2634673155672265,16,Tier 4 (likely benign),Likely benign (BP4_Strong),5/16 damaging
+112,H,Q,p.His112Gln,2979433,Uncertain significance,"criteria provided, single submitter",0.426411043486444,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),9/16 damaging
+114,K,M,p.Lys114Met,2128402,Uncertain significance,"criteria provided, single submitter",0.6742994513734949,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),13/16 damaging
+118,V,M,p.Val118Met,431721,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.6212503174815389,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),12/16 damaging
+122,R,G,p.Arg122Gly,2690448,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.5050125324796697,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),8/16 damaging
+122,R,C,p.Arg122Cys,473121,Uncertain significance,"criteria provided, single submitter",0.4827383534909489,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),9/16 damaging
+122,R,H,p.Arg122His,4768250,Uncertain significance,"criteria provided, single submitter",0.4868269327918772,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),8/16 damaging
+125,V,L,p.Val125Leu,3638328,Uncertain significance,"criteria provided, single submitter",0.6413979515774993,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),12/16 damaging
+130,D,E,p.Asp130Glu,3691405,Uncertain significance,"criteria provided, single submitter",0.2384794609162202,16,Tier 4 (likely benign),Likely benign (BP4_Strong),5/16 damaging
+131,N,S,p.Asn131Ser,1468667,Uncertain significance,"criteria provided, single submitter",0.1599151640109412,16,Tier 5 (high confidence benign),Likely benign (BP4_Strong),2/16 damaging
+134,K,E,p.Lys134Glu,3252418,Uncertain significance,"criteria provided, single submitter",0.6032901782538946,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),13/16 damaging
+135,L,V,p.Leu135Val,3643980,Uncertain significance,"criteria provided, single submitter",0.5396870014735724,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),9/16 damaging
+141,R,G,p.Arg141Gly,1313145,Uncertain significance,"criteria provided, single submitter",0.4922864221009999,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),8/16 damaging
+144,P,L,p.Pro144Leu,3014825,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.6711129346708101,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),11/16 damaging
+147,L,F,p.Leu147Phe,1740533,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.5951788498579389,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),9/16 damaging
+150,L,V,p.Leu150Val,450587,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.3082367563278477,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),6/16 damaging
+153,S,R,p.Ser153Arg,1327388,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.6885044696383548,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),11/16 damaging
+161,F,S,p.Phe161Ser,1493646,Uncertain significance,"criteria provided, single submitter",0.7830699877376003,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+164,H,Y,p.His164Tyr,2581971,Uncertain significance,"criteria provided, single submitter",0.383176892746413,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),6/16 damaging
+167,G,D,p.Gly167Asp,2221326,Uncertain significance,"criteria provided, single submitter",0.8357388584741141,5,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),5/5 damaging
+168,S,C,p.Ser168Cys,2197332,Uncertain significance,"criteria provided, single submitter",0.6193016246741115,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),11/16 damaging
+169,L,P,p.Leu169Pro,3720056,Uncertain significance,"criteria provided, single submitter",0.8023546733128573,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+172,V,M,p.Val172Met,1425501,Uncertain significance,"criteria provided, single submitter",0.5393838703025845,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),10/16 damaging
+173,D,N,p.Asp173Asn,2183753,Uncertain significance,"criteria provided, single submitter",0.4622946713548831,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),8/16 damaging
+187,T,M,p.Thr187Met,1307833,Uncertain significance,"criteria provided, single submitter",0.6297693028916067,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),12/16 damaging
+193,S,C,p.Ser193Cys,1924265,Uncertain significance,"criteria provided, single submitter",0.6602438575041504,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),12/16 damaging
+193,S,R,p.Ser193Arg,3892887,Uncertain significance,"criteria provided, single submitter",0.7108365833411565,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),12/16 damaging
+195,I,V,p.Ile195Val,3669567,Uncertain significance,"criteria provided, single submitter",0.1876833894731772,16,Tier 5 (high confidence benign),Likely benign (BP4_Strong),4/16 damaging
+195,I,R,p.Ile195Arg,624413,Uncertain significance,"criteria provided, single submitter",0.7815606274888998,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+196,A,G,p.Ala196Gly,3469428,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.4704316824926208,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),7/16 damaging
+198,V,M,p.Val198Met,4540389,Uncertain significance,"criteria provided, single submitter",0.3890830751048761,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),6/16 damaging
+202,Q,H,p.Gln202His,4745350,Uncertain significance,"criteria provided, single submitter",0.4595585591743026,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),6/16 damaging
+211,S,F,p.Ser211Phe,2431445,Uncertain significance,"criteria provided, single submitter",0.8579580532585568,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),16/16 damaging
+220,F,L,p.Phe220Leu,3602846,Uncertain significance,"criteria provided, single submitter",0.7630278993022651,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+222,T,K,p.Thr222Lys,1710858,Uncertain significance,"criteria provided, single submitter",0.8209416731810352,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+223,Q,H,p.Gln223His,1197042,Uncertain significance,"criteria provided, single submitter",0.418636264549002,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),7/16 damaging
+231,L,P,p.Leu231Pro,3368188,Uncertain significance,"criteria provided, single submitter",0.8776996097585368,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+232,R,L,p.Arg232Leu,981426,Uncertain significance,"criteria provided, single submitter",0.8773415728796268,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),16/16 damaging
+235,T,I,p.Thr235Ile,3659336,Uncertain significance,"criteria provided, single submitter",0.7157828456232496,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),12/16 damaging
+247,H,Q,p.His247Gln,1714558,Uncertain significance,"criteria provided, single submitter",0.255757646117519,16,Tier 4 (likely benign),Likely benign (BP4_Strong),4/16 damaging
+249,S,A,p.Ser249Ala,493520,Uncertain significance,"criteria provided, single submitter",0.5527609625006592,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),9/16 damaging
+249,S,D,p.Ser249Asp,493519,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.7301883545347422,5,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),5/5 damaging
+249,S,Y,p.Ser249Tyr,493518,Uncertain significance,"criteria provided, single submitter",0.776995792503622,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),14/16 damaging
+252,L,F,p.Leu252Phe,3572600,Uncertain significance,"criteria provided, single submitter",0.7557290708236855,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),12/16 damaging
+257,D,N,p.Asp257Asn,3906739,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.7558143970501292,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),14/16 damaging
+258,K,T,p.Lys258Thr,933789,Uncertain significance,"criteria provided, single submitter",0.7375416473909034,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+270,R,H,p.Arg270His,1011617,Uncertain significance,"criteria provided, single submitter",0.3499629872233015,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),5/16 damaging
+273,R,H,p.Arg273His,2505890,Uncertain significance,"criteria provided, single submitter",0.6215577459299924,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),9/16 damaging
+274,R,H,p.Arg274His,3650406,Uncertain significance,"criteria provided, single submitter",0.6373272780787844,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),9/16 damaging
+276,A,T,p.Ala276Thr,996979,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.4183948490350013,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),7/16 damaging
+276,A,P,p.Ala276Pro,1298388,Uncertain significance,"criteria provided, single submitter",0.6585152030396302,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),10/16 damaging
+279,R,C,p.Arg279Cys,3658005,Uncertain significance,"criteria provided, single submitter",0.6294227190814136,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),12/16 damaging
+279,R,L,p.Arg279Leu,2741945,Uncertain significance,"criteria provided, single submitter",0.5253043201807406,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),10/16 damaging
+282,K,M,p.Lys282Met,2705487,Uncertain significance,"criteria provided, single submitter",0.6627380019815587,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),13/16 damaging
+286,M,V,p.Met286Val,4738397,Uncertain significance,"criteria provided, single submitter",0.2876375958230708,16,Tier 4 (likely benign),Likely benign (BP4_Strong),5/16 damaging
+288,G,R,p.Gly288Arg,3382602,Uncertain significance,"criteria provided, single submitter",0.7017340813682315,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),12/16 damaging
+291,V,M,p.Val291Met,373712,Uncertain significance,"criteria provided, single submitter",0.6069026168437243,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),11/16 damaging
+294,Q,R,p.Gln294Arg,574294,Uncertain significance,"criteria provided, single submitter",0.5620787298993242,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),10/16 damaging
+298,A,V,p.Ala298Val,1721041,Uncertain significance,"criteria provided, single submitter",0.7085985417040889,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+301,T,S,p.Thr301Ser,2820450,Uncertain significance,"criteria provided, single submitter",0.3669359095264002,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),6/16 damaging
+304,A,V,p.Ala304Val,945016,Uncertain significance,"criteria provided, single submitter",0.553519238617089,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),12/16 damaging
+313,G,R,p.Gly313Arg,4744280,Uncertain significance,"criteria provided, single submitter",0.7015921451847539,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+313,G,S,p.Gly313Ser,1357712,Uncertain significance,"criteria provided, single submitter",0.5884729018396992,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),12/16 damaging
+313,G,V,p.Gly313Val,3715410,Uncertain significance,"criteria provided, single submitter",0.7029764896081289,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+314,R,C,p.Arg314Cys,1312478,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.5654182508432223,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),9/16 damaging
+318,K,Q,p.Lys318Gln,2982414,Uncertain significance,"criteria provided, single submitter",0.4263835624540868,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),7/16 damaging
+319,N,I,p.Asn319Ile,1693013,Uncertain significance,"criteria provided, single submitter",0.5608274892781905,16,Tier 3 (uncertain),Uncertain (insufficient computational evidence),10/16 damaging
+320,V,I,p.Val320Ile,4728713,Uncertain significance,"criteria provided, single submitter",0.3443807668658491,16,Tier 4 (likely benign),Likely benign (BP4_Moderate),7/16 damaging
+323,V,D,p.Val323Asp,1722034,Uncertain significance,"criteria provided, single submitter",0.8745866675628352,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+327,C,W,p.Cys327Trp,1713809,Uncertain significance,"criteria provided, single submitter",0.82418298290537,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+327,C,G,p.Cys327Gly,1497166,Uncertain significance,"criteria provided, single submitter",0.6801796413546273,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),13/16 damaging
+328,V,A,p.Val328Ala,2388648,Uncertain significance,"criteria provided, single submitter",0.4149496830057298,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),9/16 damaging
+330,G,E,p.Gly330Glu,4740818,Uncertain significance,"criteria provided, single submitter",0.8515443526292014,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+330,G,R,p.Gly330Arg,2504617,Uncertain significance,"criteria provided, single submitter",0.8513856656890902,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),15/16 damaging
+333,H,Q,p.His333Gln,2629993,Uncertain significance,"criteria provided, single submitter",0.6946612144910632,16,Tier 2 (likely pathogenic),Likely pathogenic (PP3_Strong),13/16 damaging
+338,T,A,p.Thr338Ala,2842930,Uncertain significance,"criteria provided, single submitter",0.4814964326564934,14,Tier 3 (uncertain),Likely benign (BP4_Moderate),8/14 damaging
+341,G,R,p.Gly341Arg,1054825,Uncertain significance,"criteria provided, single submitter",0.816559066936359,16,Tier 1 (high confidence pathogenic),Likely pathogenic (PP3_Strong),14/16 damaging
+346,E,K,p.Glu346Lys,3981028,Uncertain significance,"criteria provided, single submitter",0.6238804857940606,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),12/16 damaging
+349,D,N,p.Asp349Asn,1776135,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.6634415648835584,16,Tier 2 (likely pathogenic),Uncertain (insufficient computational evidence),12/16 damaging
+350,V,M,p.Val350Met,1056082,Uncertain significance,"criteria provided, multiple submitters, no conflicts",0.4804836485389394,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),9/16 damaging
+355,C,G,p.Cys355Gly,2833982,Uncertain significance,"criteria provided, single submitter",0.4313206632765097,16,Tier 3 (uncertain),Likely benign (BP4_Moderate),9/16 damaging

@@ -1,0 +1,24 @@
+name: paper7_wdr45_variant_catalog
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.12.3
+  - numpy=1.26.4
+  - scipy=1.17.1
+  - pandas=3.0.1
+  - scikit-learn=1.8.0
+  - matplotlib=3.10.8
+  - seaborn=0.13.2
+  - biopython=1.86
+  - requests=2.32.5
+  - h5py=3.16.0
+  - openpyxl=3.1.5
+  - pip
+  - pip:
+    - fair-esm==2.0.0
+    - torch>=2.3.0
+    - plotly==6.1.2
+    - pyBigWig==0.3.23
+    - mygene==3.2.2

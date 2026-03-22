@@ -1,0 +1,14 @@
+# Large downloaded files (re-downloadable)
+data/external/alphamissense/AlphaMissense_aa_substitutions.tsv.gz
+data/external/alphamissense/AlphaMissense_hg38.tsv.gz
+data/external/dbnsfp/*.gz
+data/external/cadd/*.gz
+
+# Nohup logs
+*.nohup.log
+data/external/download_nohup.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/

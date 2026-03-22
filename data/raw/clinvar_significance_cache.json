@@ -1,0 +1,1337 @@
+{
+  "981409": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2024/05/06 00:00"
+  },
+  "2579518": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/09/08 00:00"
+  },
+  "620005": {
+    "description": "Pathogenic/Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2019/05/01 00:00"
+  },
+  "1698942": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2023/01/01 00:00"
+  },
+  "4711962": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/01/28 00:00"
+  },
+  "3634890": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/01/19 00:00"
+  },
+  "1538320": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2023/08/02 00:00"
+  },
+  "947175": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/06/18 00:00"
+  },
+  "2098623": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/02/18 00:00"
+  },
+  "2229242": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/02/22 00:00"
+  },
+  "775006": {
+    "description": "Benign/Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/10/02 00:00"
+  },
+  "1702827": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/02/17 00:00"
+  },
+  "3654384": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/10/24 00:00"
+  },
+  "449527": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2021/08/27 00:00"
+  },
+  "1319813": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/11/03 00:00"
+  },
+  "932493": {
+    "description": "Benign/Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/12/09 00:00"
+  },
+  "420854": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2016/03/30 00:00"
+  },
+  "4536545": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/06/03 00:00"
+  },
+  "620358": {
+    "description": "Pathogenic/Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2019/10/21 00:00"
+  },
+  "2169647": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/01/27 00:00"
+  },
+  "813007": {
+    "description": "Pathogenic",
+    "review_status": "no assertion criteria provided",
+    "last_evaluated": "1/01/01 00:00"
+  },
+  "1041372": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/08/06 00:00"
+  },
+  "1686305": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/05/04 00:00"
+  },
+  "977628": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2019/11/01 00:00"
+  },
+  "1026966": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/01/30 00:00"
+  },
+  "1064356": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/03/13 00:00"
+  },
+  "660500": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/10/16 00:00"
+  },
+  "3712266": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/04/21 00:00"
+  },
+  "1170598": {
+    "description": "Benign/Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/11/18 00:00"
+  },
+  "4685506": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "1/01/01 00:00"
+  },
+  "1704205": {
+    "description": "Likely pathogenic",
+    "review_status": "no assertion criteria provided",
+    "last_evaluated": "1/01/01 00:00"
+  },
+  "2743795": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/07/16 00:00"
+  },
+  "1736349": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/07/27 00:00"
+  },
+  "540349": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/11/03 00:00"
+  },
+  "3362325": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/06/02 00:00"
+  },
+  "985199": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2019/10/03 00:00"
+  },
+  "984996": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/11/27 00:00"
+  },
+  "1346224": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/10/27 00:00"
+  },
+  "2793232": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/01/15 00:00"
+  },
+  "451036": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2026/01/19 00:00"
+  },
+  "2121188": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/04/03 00:00"
+  },
+  "804000": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2019/05/28 00:00"
+  },
+  "2317569": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/10/06 00:00"
+  },
+  "473119": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/07/12 00:00"
+  },
+  "3691996": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/08/29 00:00"
+  },
+  "2805589": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/12/30 00:00"
+  },
+  "985039": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2019/02/07 00:00"
+  },
+  "813807": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/09/28 00:00"
+  },
+  "4746670": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/10/11 00:00"
+  },
+  "935230": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/12/15 00:00"
+  },
+  "1437643": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/10/28 00:00"
+  },
+  "2134301": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/12/06 00:00"
+  },
+  "2704412": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/12/20 00:00"
+  },
+  "840306": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/08/24 00:00"
+  },
+  "1446397": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/04/10 00:00"
+  },
+  "1075892": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/10/13 00:00"
+  },
+  "1314431": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/09/30 00:00"
+  },
+  "567282": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/05/30 00:00"
+  },
+  "1479692": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/06/18 00:00"
+  },
+  "1073994": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/01/21 00:00"
+  },
+  "2737224": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/12/09 00:00"
+  },
+  "3340488": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/09/16 00:00"
+  },
+  "2429914": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2016/08/22 00:00"
+  },
+  "3336977": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/05/27 00:00"
+  },
+  "684465": {
+    "description": "not provided",
+    "review_status": "no classification provided",
+    "last_evaluated": "1/01/01 00:00"
+  },
+  "871502": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/01/01 00:00"
+  },
+  "836472": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/05/13 00:00"
+  },
+  "1165026": {
+    "description": "Benign/Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/11/23 00:00"
+  },
+  "540347": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/12/12 00:00"
+  },
+  "4801008": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/11/24 00:00"
+  },
+  "571895": {
+    "description": "Benign/Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/05/01 00:00"
+  },
+  "2062046": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2025/08/13 00:00"
+  },
+  "473120": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/05/15 00:00"
+  },
+  "1484760": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/06/18 00:00"
+  },
+  "981453": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/09/10 00:00"
+  },
+  "540348": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/08/24 00:00"
+  },
+  "2443995": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/10/17 00:00"
+  },
+  "489040": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/08/08 00:00"
+  },
+  "2443534": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/09/09 00:00"
+  },
+  "540350": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/08/08 00:00"
+  },
+  "2500633": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/12/15 00:00"
+  },
+  "962203": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2025/09/15 00:00"
+  },
+  "1134059": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2022/03/19 00:00"
+  },
+  "4742899": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/08/20 00:00"
+  },
+  "426282": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/11/12 00:00"
+  },
+  "1698422": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/08/05 00:00"
+  },
+  "1070071": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/02/23 00:00"
+  },
+  "2823037": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/12/21 00:00"
+  },
+  "2979433": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/10/29 00:00"
+  },
+  "511357": {
+    "description": "Benign/Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/08/29 00:00"
+  },
+  "2128402": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/11/08 00:00"
+  },
+  "959073": {
+    "description": "Likely benign",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/08/18 00:00"
+  },
+  "3896752": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/05/06 00:00"
+  },
+  "431721": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2022/09/25 00:00"
+  },
+  "2690448": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/11/06 00:00"
+  },
+  "473121": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/05/20 00:00"
+  },
+  "4768250": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2026/01/14 00:00"
+  },
+  "976755": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2023/07/18 00:00"
+  },
+  "3638328": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/02/02 00:00"
+  },
+  "1491319": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/08/10 00:00"
+  },
+  "3691405": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/01/13 00:00"
+  },
+  "663904": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2022/06/27 00:00"
+  },
+  "964459": {
+    "description": "Likely benign",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/01/20 00:00"
+  },
+  "1468667": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/11/13 00:00"
+  },
+  "583164": {
+    "description": "Likely benign",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/04/17 00:00"
+  },
+  "3252418": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/10/03 00:00"
+  },
+  "3643980": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/03/12 00:00"
+  },
+  "2854071": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/04/09 00:00"
+  },
+  "3897658": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/04/07 00:00"
+  },
+  "1313145": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/04/28 00:00"
+  },
+  "3014825": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/10/23 00:00"
+  },
+  "586936": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2024/03/01 00:00"
+  },
+  "3359125": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/05/29 00:00"
+  },
+  "1740533": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2023/03/20 00:00"
+  },
+  "450587": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2023/11/03 00:00"
+  },
+  "3377326": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/10/09 00:00"
+  },
+  "1327388": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/12/31 00:00"
+  },
+  "976376": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/03/21 00:00"
+  },
+  "1493646": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/09/21 00:00"
+  },
+  "1380571": {
+    "description": "Benign/Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/10/22 00:00"
+  },
+  "3897168": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/10/29 00:00"
+  },
+  "504345": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/02/19 00:00"
+  },
+  "1709883": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/07/14 00:00"
+  },
+  "2581971": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/06/06 00:00"
+  },
+  "2811521": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/08/10 00:00"
+  },
+  "2576564": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/07/26 00:00"
+  },
+  "2221326": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/11/10 00:00"
+  },
+  "3901154": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/04/29 00:00"
+  },
+  "429786": {
+    "description": "Pathogenic/Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2021/08/28 00:00"
+  },
+  "2197332": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/10/02 00:00"
+  },
+  "1335977": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/11/19 00:00"
+  },
+  "3720056": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/11/20 00:00"
+  },
+  "522050": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2020/05/28 00:00"
+  },
+  "975779": {
+    "description": "Pathogenic",
+    "review_status": "no assertion criteria provided",
+    "last_evaluated": "2019/01/01 00:00"
+  },
+  "1425501": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/12/21 00:00"
+  },
+  "2183753": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/06/09 00:00"
+  },
+  "1096700": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2026/01/26 00:00"
+  },
+  "4281404": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/09/01 00:00"
+  },
+  "3897655": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/04/07 00:00"
+  },
+  "1307833": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2019/03/28 00:00"
+  },
+  "3897652": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/04/07 00:00"
+  },
+  "4539827": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "1/01/01 00:00"
+  },
+  "3656558": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/09/03 00:00"
+  },
+  "568990": {
+    "description": "Benign/Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/10/28 00:00"
+  },
+  "489044": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/10/18 00:00"
+  },
+  "3892887": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/06/29 00:00"
+  },
+  "1924265": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/08/22 00:00"
+  },
+  "3669567": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/10/17 00:00"
+  },
+  "624413": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/12/01 00:00"
+  },
+  "3469428": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/06/26 00:00"
+  },
+  "4540389": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/06/24 00:00"
+  },
+  "931294": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/02/11 00:00"
+  },
+  "503923": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2022/05/04 00:00"
+  },
+  "4745350": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/12/21 00:00"
+  },
+  "962128": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/04/05 00:00"
+  },
+  "1320133": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/10/02 00:00"
+  },
+  "2626856": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/01/27 00:00"
+  },
+  "4795914": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/07/31 00:00"
+  },
+  "2431445": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/02/06 00:00"
+  },
+  "4634706": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/12/05 00:00"
+  },
+  "3383969": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/12/06 00:00"
+  },
+  "2442363": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2025/05/30 00:00"
+  },
+  "3602846": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/08/07 00:00"
+  },
+  "1710858": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/04/13 00:00"
+  },
+  "1197042": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2019/11/11 00:00"
+  },
+  "2704269": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/06/09 00:00"
+  },
+  "2664290": {
+    "description": "not provided",
+    "review_status": "no classification provided",
+    "last_evaluated": "1/01/01 00:00"
+  },
+  "2831669": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/08/04 00:00"
+  },
+  "524156": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/05/01 00:00"
+  },
+  "3368188": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/01/25 00:00"
+  },
+  "639948": {
+    "description": "Pathogenic/Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2026/01/15 00:00"
+  },
+  "805749": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2026/01/05 00:00"
+  },
+  "981426": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/09/10 00:00"
+  },
+  "3897656": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/04/07 00:00"
+  },
+  "2166896": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2025/03/14 00:00"
+  },
+  "3897659": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/04/07 00:00"
+  },
+  "3659336": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/07/12 00:00"
+  },
+  "2804672": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2024/12/23 00:00"
+  },
+  "1714558": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/01/27 00:00"
+  },
+  "493520": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/07/01 00:00"
+  },
+  "493518": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/07/01 00:00"
+  },
+  "493519": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2022/01/06 00:00"
+  },
+  "418542": {
+    "description": "Pathogenic/Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/12/16 00:00"
+  },
+  "1184258": {
+    "description": "Likely pathogenic",
+    "review_status": "no assertion criteria provided",
+    "last_evaluated": "2021/03/29 00:00"
+  },
+  "3572600": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/07/11 00:00"
+  },
+  "546333": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2025/10/24 00:00"
+  },
+  "871500": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2018/10/01 00:00"
+  },
+  "3906739": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2026/01/17 00:00"
+  },
+  "933789": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/01/28 00:00"
+  },
+  "1686303": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2024/11/04 00:00"
+  },
+  "976172": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/08/03 00:00"
+  },
+  "1709095": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/02/02 00:00"
+  },
+  "1072452": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/01/21 00:00"
+  },
+  "986842": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/10/23 00:00"
+  },
+  "501146": {
+    "description": "Likely benign",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/05/25 00:00"
+  },
+  "1011617": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/08/30 00:00"
+  },
+  "2505890": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2026/01/23 00:00"
+  },
+  "3650406": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/06/10 00:00"
+  },
+  "1298388": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/07/27 00:00"
+  },
+  "996979": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/11/16 00:00"
+  },
+  "3658005": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/06/26 00:00"
+  },
+  "2741945": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/11/11 00:00"
+  },
+  "2705487": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/12/25 00:00"
+  },
+  "4738397": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/06/12 00:00"
+  },
+  "3382602": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "1/01/01 00:00"
+  },
+  "2125781": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/04/12 00:00"
+  },
+  "976312": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/11/01 00:00"
+  },
+  "545700": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2020/03/19 00:00"
+  },
+  "373712": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2016/12/09 00:00"
+  },
+  "987166": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/10/23 00:00"
+  },
+  "574294": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/02/25 00:00"
+  },
+  "4073534": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/08/05 00:00"
+  },
+  "429970": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2017/05/18 00:00"
+  },
+  "1721041": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/10/05 00:00"
+  },
+  "2444398": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/02/23 00:00"
+  },
+  "2820450": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/08/24 00:00"
+  },
+  "2810785": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/10/30 00:00"
+  },
+  "1184945": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/06/17 00:00"
+  },
+  "945016": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/07/19 00:00"
+  },
+  "2044157": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/12/16 00:00"
+  },
+  "2120504": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/06/14 00:00"
+  },
+  "2753696": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2024/01/04 00:00"
+  },
+  "1076011": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2020/08/31 00:00"
+  },
+  "4744280": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/06/18 00:00"
+  },
+  "1357712": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/02/03 00:00"
+  },
+  "3715410": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/09/25 00:00"
+  },
+  "3897651": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/04/07 00:00"
+  },
+  "1159438": {
+    "description": "Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/11/23 00:00"
+  },
+  "1312478": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/06/27 00:00"
+  },
+  "379252": {
+    "description": "Benign/Likely benign",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/10/22 00:00"
+  },
+  "1520401": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2025/06/23 00:00"
+  },
+  "650802": {
+    "description": "Likely benign",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/06/14 00:00"
+  },
+  "2982414": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/08/21 00:00"
+  },
+  "2630550": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/02/10 00:00"
+  },
+  "1693013": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/06/24 00:00"
+  },
+  "4728713": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/05/26 00:00"
+  },
+  "1578177": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2025/01/19 00:00"
+  },
+  "1722034": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/12/22 00:00"
+  },
+  "3382662": {
+    "description": "Pathogenic/Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/09/24 00:00"
+  },
+  "3369180": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/02/12 00:00"
+  },
+  "1497166": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/05/22 00:00"
+  },
+  "1713809": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/02/20 00:00"
+  },
+  "3653729": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/05/17 00:00"
+  },
+  "2388648": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2021/09/14 00:00"
+  },
+  "4634705": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2025/10/21 00:00"
+  },
+  "4740818": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/09/28 00:00"
+  },
+  "2504617": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/06/13 00:00"
+  },
+  "4795913": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2026/01/08 00:00"
+  },
+  "2629993": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/01/19 00:00"
+  },
+  "935908": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2019/09/21 00:00"
+  },
+  "2083404": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/08/09 00:00"
+  },
+  "2842930": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/03/04 00:00"
+  },
+  "4531322": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/01/27 00:00"
+  },
+  "1054825": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/11/15 00:00"
+  },
+  "849996": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2019/05/21 00:00"
+  },
+  "4071605": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/01/27 00:00"
+  },
+  "643939": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/10/28 00:00"
+  },
+  "1386002": {
+    "description": "Pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/06/13 00:00"
+  },
+  "3981028": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/04/06 00:00"
+  },
+  "3764408": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/08/19 00:00"
+  },
+  "1776135": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2024/01/19 00:00"
+  },
+  "3028894": {
+    "description": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2024/02/09 00:00"
+  },
+  "1056082": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/06/03 00:00"
+  },
+  "1503754": {
+    "description": "Conflicting classifications of pathogenicity",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2024/10/23 00:00"
+  },
+  "2833982": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/08/10 00:00"
+  },
+  "2118566": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2023/12/11 00:00"
+  },
+  "2099376": {
+    "description": "Uncertain significance",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2022/08/31 00:00"
+  }
+}

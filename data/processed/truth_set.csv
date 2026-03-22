@@ -1,0 +1,34 @@
+position,ref_aa,alt_aa,hgvs_p,label,tier,source,clinvar_description
+1,M,I,p.M1I,pathogenic,1,ClinVar (2579518),Pathogenic
+1,M,K,p.M1K,pathogenic,1,ClinVar (620005),Pathogenic/Likely pathogenic
+1,M,T,p.M1T,pathogenic,1,ClinVar (1698942),Pathogenic
+14,F,S,p.F14S,pathogenic,1,ClinVar (420854),Likely pathogenic
+36,P,H,p.P36H,pathogenic,1,ClinVar (1704205),Likely pathogenic
+57,L,P,p.L57P,pathogenic,1,ClinVar (804000),Likely pathogenic
+61,N,K,p.N61K,pathogenic,1,ClinVar (2805589),Likely pathogenic
+62,L,P,p.L62P,pathogenic,1,ClinVar (813807),Likely pathogenic
+67,G,D,p.G67D,pathogenic,1,ClinVar (840306),Likely pathogenic
+79,V,L,p.V79L,pathogenic,1,ClinVar (2429914),Pathogenic
+82,W,S,p.W82S,pathogenic,1,ClinVar (3336977),Likely pathogenic
+146,G,E,p.G146E,pathogenic,1,ClinVar (3359125),Likely pathogenic
+159,L,P,p.L159P,pathogenic,1,ClinVar (976376),Likely pathogenic
+167,G,R,p.G167R,pathogenic,1,ClinVar (3901154),Likely pathogenic
+167,G,E,p.G167E,pathogenic,1,ClinVar (429786),Pathogenic/Likely pathogenic
+188,I,S,p.I188S,pathogenic,1,ClinVar (3897652),Likely pathogenic
+188,I,N,p.I188N,pathogenic,1,ClinVar (3656558),Pathogenic
+214,G,R,p.G214R,pathogenic,1,ClinVar (4634706),Likely pathogenic
+214,G,V,p.G214V,pathogenic,1,ClinVar (3383969),Likely pathogenic
+232,R,H,p.R232H,pathogenic,1,ClinVar (639948),Pathogenic/Likely pathogenic
+233,R,L,p.R233L,pathogenic,1,ClinVar (3897656),Likely pathogenic
+234,G,D,p.G234D,pathogenic,1,ClinVar (3897659),Likely pathogenic
+252,L,P,p.L252P,pathogenic,1,ClinVar (1184258),Likely pathogenic
+310,C,R,p.C310R,pathogenic,1,ClinVar (2120504),Likely pathogenic
+280,V,M,p.Val280Met,benign,1,gnomAD (AF=0.006747),
+189,N,S,p.Asn189Ser,benign,1,gnomAD (AF=0.000172),
+13,R,H,p.Arg13His,benign,1,gnomAD (AF=0.000151),
+34,V,M,p.Val34Met,benign,1,gnomAD (AF=0.000121),
+113,D,N,p.Asp113Asn,benign,1,gnomAD (AF=0.000098),
+315,N,T,p.Asn315Thr,benign,1,gnomAD (AF=0.000090),
+109,R,C,p.Arg109Cys,benign,1,gnomAD (AF=0.000080),
+269,T,P,p.Thr269Pro,benign,1,gnomAD (AF=0.000060),
+133,R,Q,p.Arg133Gln,benign,1,gnomAD (AF=0.000053),
