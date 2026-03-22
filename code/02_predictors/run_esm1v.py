@@ -26,10 +26,14 @@ OUTPUT_PATH = PROJECT_DIR / "data/processed/predictor_scores/esm1v.csv"
 
 PROTEIN_SEQ = None  # loaded from saturation_variants
 
-# ESM-1v has 5 model checkpoints — using checkpoint 1 to keep CPU usage low.
-# All 5 can be averaged for marginal accuracy improvement if desired.
+# ESM-1v has 5 model checkpoints — average all 5 for robust scoring.
+# Meier et al. 2021 recommend averaging across all checkpoints.
 ESM1V_MODELS = [
     "esm1v_t33_650M_UR90S_1",
+    "esm1v_t33_650M_UR90S_2",
+    "esm1v_t33_650M_UR90S_3",
+    "esm1v_t33_650M_UR90S_4",
+    "esm1v_t33_650M_UR90S_5",
 ]
 
 AMINO_ACIDS = "ACDEFGHIKLMNPQRSTVWY"

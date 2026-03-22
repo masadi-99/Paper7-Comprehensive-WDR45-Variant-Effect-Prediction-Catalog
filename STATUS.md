@@ -1,5 +1,5 @@
 # Paper 7 — Comprehensive WDR45 Variant Effect Prediction Catalog
-## Status: PIPELINE COMPLETE — Ready for manuscript drafting
+## Status: PIPELINE COMPLETE — Two optional improvements ready to run, then manuscript
 
 ---
 
@@ -32,6 +32,7 @@ Paper7-Comprehensive-WDR45-Variant-Effect-Prediction-Catalog/
 │   │   ├── run_esm1v.py                      # 100% coverage, CPU inference
 │   │   ├── run_dbnsfp.py                     # 14 predictors via myvariant.info API
 │   │   ├── run_polyphen2.py                  # Batch API failed; scores from dbNSFP instead
+│   │   ├── integrate_cadd_prescored.py       # Maps CADD pre-scored SNVs to protein variants
 │   │   └── merge_scores.py                   # Merges all into master table
 │   ├── 03_analysis/
 │   │   ├── benchmark_predictors.py           # ROC/PR AUC, bootstrap CIs
@@ -45,6 +46,7 @@ Paper7-Comprehensive-WDR45-Variant-Effect-Prediction-Catalog/
 ├── data/
 │   ├── external/
 │   │   ├── alphamissense/                    # Downloaded AM files (~1.8 GB total)
+│   │   ├── cadd/wdr45_cadd_prescored.tsv     # 18,000 pre-scored SNVs from CADD v1.7
 │   │   └── dbnsfp/                           # Empty (used API instead of download)
 │   ├── processed/
 │   │   ├── saturation_variants.csv           # 6,840 rows, the master variant list
@@ -210,14 +212,34 @@ All in PNG (300 dpi) + PDF format.
 
 ## WHAT'S NOT DONE
 
-### Manuscript (manuscript/ is empty)
+### 1. ESM-1v: Run all 5 checkpoints (READY TO GO)
+**Status:** Script already updated, all 5 model checkpoints already downloaded to `~/.cache/torch/hub/checkpoints/`.
+The file `code/02_predictors/run_esm1v.py` has been edited to list all 5 models. Just run:
+```bash
+source /home/masadi/Tara/.venv/bin/activate
+OMP_NUM_THREADS=4 python Paper7-.../code/02_predictors/run_esm1v.py
+```
+This takes ~2.5 hours on CPU (5 × ~30 min each). After completion, re-run the full pipeline from merge_scores.py onward.
+
+Currently using only checkpoint 1. Meier et al. 2021 recommend averaging all 5 for more robust scoring. Current ESM-1v AUC = 0.968 with 1 checkpoint; expect marginal improvement with 5.
+
+### 2. CADD pre-scored integration (DONE but scores unchanged)
+Downloaded 18,000 CADD pre-scored SNVs from the whole-genome file via remote tabix (with SSL fix: `export SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt`). Script at `code/02_predictors/integrate_cadd_prescored.py`.
+
+**Result:** Coverage stays at 2,130/6,840 (31.1%) — this is the theoretical maximum for CADD since only 2,130 amino acid substitutions are reachable via single-nucleotide codon changes. The pre-scored file confirmed our existing scores; no new coverage gained. The ~31% limit applies to ALL SNV-based predictors (REVEL, SIFT, MetaRNN, etc.) and is fundamental, not fixable.
+
+The downloaded CADD file is at `data/external/cadd/wdr45_cadd_prescored.tsv`.
+
+### 3. dbNSFP bulk download (NOT NEEDED)
+We attempted downloading dbNSFP chrX from S3 — URLs are not valid for direct download (requires academic license portal). However, myvariant.info API already got 2,111/2,130 SNV-accessible variants (99.1%). The 19 missing variants are negligible. **No action needed.**
+
+### 4. Manuscript (manuscript/ is empty)
 The manuscript has not been drafted. All data, figures, and tables are ready.
 
-### Optional predictor additions
+### 5. Optional predictor additions (low priority)
 - **MutPred2:** Requires manual web submission at mutpred2.mutdb.org, 2-5 day queue. Would add molecular mechanism predictions (which pathways are disrupted).
 - **PROVEAN standalone:** The standalone PROVEAN server (provean.jcvi.org) could give 100% coverage vs the 31% from dbNSFP. Requires batch submission in groups of 100.
 - **PolyPhen-2 standalone:** Same situation — batch web submission could give 100% coverage.
-- **ESM-1v additional checkpoints:** Currently using 1 of 5 model checkpoints. Averaging all 5 gives marginal accuracy improvement but would take ~3 more hours on CPU.
 
 ### Self-checks from the briefing (status)
 - [x] Correct transcript/protein for all coordinate systems (verified NM_001029896.2 → Q9Y484)
@@ -228,14 +250,11 @@ The manuscript has not been drafted. All data, figures, and tables are ready.
 
 ---
 
-## GIT HISTORY
-```
-3aacf9b Paper7: Integrate ESM-1v as 16th predictor, re-run full pipeline
-df6dca9 Paper7 Steps 18-19: Web resource, figures, and lab notebook
-1167cdc Paper7 Steps 5-17: Complete predictor catalog and analysis
-95f597c Paper7 Steps 2-4: Variant generation, truth set, and input formats
-343735a Paper7 Step 1: Project structure + environment setup
-```
+## GIT
+- **Parent repo (Tara):** `origin https://github.com/masadi-99/BPAN-Drug-Repurposing.git` on branch `master`
+- **Paper 7 standalone repo:** `origin https://github.com/masadi-99/Paper7-Comprehensive-WDR45-Variant-Effect-Prediction-Catalog.git` on branch `main`
+  - Has its own `.git` inside the Paper7 folder
+  - Git config: user.name "Tara", user.email "tara@stanford.edu"
 
 ---
 
@@ -243,29 +262,40 @@ df6dca9 Paper7 Steps 18-19: Web resource, figures, and lab notebook
 ```bash
 cd /home/masadi/Tara
 source .venv/bin/activate
+P7=Paper7-Comprehensive-WDR45-Variant-Effect-Prediction-Catalog
 
 # Step 2-4: Variant prep (fast, ~2 min)
-python Paper7-.../code/01_variant_prep/generate_saturation_variants.py
-python Paper7-.../code/01_variant_prep/build_truth_set.py
-python Paper7-.../code/01_variant_prep/prepare_input_formats.py
+python $P7/code/01_variant_prep/generate_saturation_variants.py
+python $P7/code/01_variant_prep/build_truth_set.py
+python $P7/code/01_variant_prep/prepare_input_formats.py
 
-# Step 5-12: Predictors (AlphaMissense ~1 min, dbNSFP ~5 min, ESM-1v ~35 min)
-python Paper7-.../code/02_predictors/run_alphamissense.py
-python Paper7-.../code/02_predictors/run_dbnsfp.py
-python Paper7-.../code/02_predictors/run_eve.py
-OMP_NUM_THREADS=4 python Paper7-.../code/02_predictors/run_esm1v.py
+# Step 5-12: Predictors
+python $P7/code/02_predictors/run_alphamissense.py          # ~1 min
+python $P7/code/02_predictors/run_dbnsfp.py                 # ~5 min (API calls)
+python $P7/code/02_predictors/run_eve.py                    # instant (WDR45 not in EVE)
+OMP_NUM_THREADS=4 python $P7/code/02_predictors/run_esm1v.py  # ~2.5 hrs (5 checkpoints) or ~30 min (1 checkpoint)
+python $P7/code/02_predictors/integrate_cadd_prescored.py   # instant (uses pre-downloaded file)
 
 # Step 13-17: Analysis (~1 min total)
-python Paper7-.../code/02_predictors/merge_scores.py
-python Paper7-.../code/03_analysis/benchmark_predictors.py
-python Paper7-.../code/03_analysis/ensemble_scoring.py
-python Paper7-.../code/03_analysis/structural_correlation.py
-python Paper7-.../code/03_analysis/vus_reclassification.py
+python $P7/code/02_predictors/merge_scores.py
+python $P7/code/03_analysis/benchmark_predictors.py
+python $P7/code/03_analysis/ensemble_scoring.py
+python $P7/code/03_analysis/structural_correlation.py
+python $P7/code/03_analysis/vus_reclassification.py
 
 # Step 18-19: Outputs (~30 sec)
-python Paper7-.../code/05_figures/generate_figures.py
-python Paper7-.../code/04_web_resource/build_web_resource.py
+python $P7/code/05_figures/generate_figures.py
+python $P7/code/04_web_resource/build_web_resource.py
 ```
+
+### CADD pre-scored download (if needed again)
+The CADD tabix fetch requires an SSL cert fix on this system:
+```bash
+export SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
+export CURL_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
+export HTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
+```
+Then use pysam TabixFile to fetch from `https://krishna.gs.washington.edu/download/CADD/v1.7/GRCh38/whole_genome_SNVs.tsv.gz` region `X:49074000-49080000`. See `integrate_cadd_prescored.py` for the full integration.
 
 ---
 
